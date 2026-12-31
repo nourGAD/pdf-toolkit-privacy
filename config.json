@@ -12,6 +12,11 @@
       "url": "mailto:nour0gad@gmail.com?subject=PDF%20Toolkit"
     },
     {
+      "id": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@PocketAppsHub"
+    },
+    {
       "id": "linkedin",
       "label": "LinkedIn",
       "url": "https://www.linkedin.com/in/nour-gad"
