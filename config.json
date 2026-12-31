@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "social": [
+    {
+      "id": "whatsapp",
+      "label": "WhatsApp",
+      "url": "https://wa.me/201040056434?text=Hi%2C%20about%20PDF%20Toolkit%3A%20"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "url": "mailto:nour0gad@gmail.com?subject=PDF%20Toolkit"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/nour-gad"
+    },
+    {
+      "id": "website",
+      "label": "Website",
+      "url": "https://nourgad.github.io"
+    }
+  ],
+  "seasons": [
+    {
+      "id": "xmas-2026",
+      "from": "2026-12-20",
+      "to": "2027-01-07",
+      "emoji": "🎄",
+      "titleEn": "Merry Christmas & Happy New Year!",
+      "titleAr": "كل سنة وأنتم طيبين 🎄",
+      "subEn": "Wishing you a 2027 full of good news",
+      "subAr": "سنة جديدة سعيدة عليكم 2027",
+      "colors": [
+        "#0F5132",
+        "#B02A37"
+      ],
+      "decor": "snow",
+      "notifyEn": "Happy New Year from PDF Toolkit 🎉",
+      "notifyAr": "سنة سعيدة من PDF Toolkit 🎉"
+    },
+    {
+      "id": "ramadan-2027",
+      "from": "2027-02-07",
+      "to": "2027-03-08",
+      "emoji": "🌙",
+      "titleEn": "Ramadan Kareem",
+      "titleAr": "رمضان كريم 🌙",
+      "subEn": "Read and listen to your files anytime — Read aloud 🔊",
+      "subAr": "اقرا واسمع ملفاتك في أي وقت — القراءة بالصوت 🔊",
+      "colors": [
+        "#1B2A4A",
+        "#6B4E16"
+      ],
+      "decor": "lanterns",
+      "notifyEn": "Ramadan Kareem 🌙 from PDF Toolkit",
+      "notifyAr": "رمضان كريم 🌙 كل سنة وأنتم طيبين"
+    },
+    {
+      "id": "eid-fitr-2027",
+      "from": "2027-03-09",
+      "to": "2027-03-12",
+      "emoji": "🎉",
+      "titleEn": "Eid Mubarak!",
+      "titleAr": "عيد مبارك 🎉",
+      "subEn": "Happy Eid al-Fitr to you and your family",
+      "subAr": "عيد فطر سعيد عليكم وعلى عيلتكم",
+      "colors": [
+        "#0E7C66",
+        "#D4A017"
+      ],
+      "decor": "confetti",
+      "notifyEn": "Eid Mubarak 🎉 from PDF Toolkit",
+      "notifyAr": "عيد مبارك 🎉 كل سنة وأنتم طيبين"
+    },
+    {
+      "id": "mothers-day-2027",
+      "from": "2027-03-21",
+      "to": "2027-03-21",
+      "emoji": "💐",
+      "titleEn": "Happy Mother's Day",
+      "titleAr": "كل سنة وكل أم طيبة 💐",
+      "colors": [
+        "#B83280",
+        "#F687B3"
+      ],
+      "decor": "hearts"
+    },
+    {
+      "id": "eid-adha-2027",
+      "from": "2027-05-15",
+      "to": "2027-05-19",
+      "emoji": "🐑",
+      "titleEn": "Eid al-Adha Mubarak!",
+      "titleAr": "عيد أضحى مبارك 🐑",
+      "subEn": "Wishing you a blessed Eid",
+      "subAr": "كل سنة وأنتم طيبين",
+      "colors": [
+        "#14532D",
+        "#A16207"
+      ],
+      "decor": "stars",
+      "notifyEn": "Eid al-Adha Mubarak 🐑",
+      "notifyAr": "عيد أضحى مبارك 🐑 كل سنة وأنتم طيبين"
+    },
+    {
+      "id": "hijri-1449",
+      "from": "2027-06-06",
+      "to": "2027-06-07",
+      "emoji": "🌙",
+      "titleEn": "Happy Islamic New Year",
+      "titleAr": "سنة هجرية سعيدة 🌙",
+      "colors": [
+        "#1E3A5F",
+        "#2F855A"
+      ],
+      "decor": "stars"
+    },
+    {
+      "id": "back-to-school-2027",
+      "from": "2027-09-15",
+      "to": "2027-09-30",
+      "emoji": "🎒",
+      "titleEn": "Back to school",
+      "titleAr": "رجوع المدارس 🎒",
+      "subEn": "Scan homework and notes into one PDF",
+      "subAr": "صوّر الواجب والمذكرات في ملف PDF واحد",
+      "colors": [
+        "#1D4ED8",
+        "#F59E0B"
+      ],
+      "decor": "none",
+      "tool": "jpg2pdf"
+    }
+  ],
+  "news": []
+}
